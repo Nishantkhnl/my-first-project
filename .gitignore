@@ -1,0 +1,9 @@
+# Generated Excel files (recreate them by running the scripts)
+messy_data.xlsx
+cleaned_data.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
